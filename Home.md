@@ -1,3 +1,3 @@
-Welcome to the JunkBox_Libpp wiki!
+# Welcome to the JunkBox_Libpp wiki!
 
-compile the [[libjpeg]]
+## [compile the libjpeg](../libjpeg)
